@@ -1,8 +1,10 @@
-# Ignorar la carpeta de datos de MySQL
+# Ignorar carpeta de datos de MySQL
 src/datadir/*
+
+# Mantener la carpeta vacía (opcional)
 !src/datadir/.gitkeep
 
-# Ignorar logs y archivos temporales
+# Ignorar archivos temporales o sockets
 *.sock
 *.pid
 *.log
